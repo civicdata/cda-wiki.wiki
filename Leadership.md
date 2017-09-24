@@ -3,7 +3,7 @@ Anthony Bouvier @thebouv
 Margeaux Spring @cheapwebmonkey  
 Robert Kahne @rkahne  
 
-## Core Members
+### Core Members
 Chris Harrell @lazarusllc 
 Pat Smith @cityresearch   
 Austyn Hill @thelilacllama    
