@@ -4,7 +4,7 @@ Margeaux Spring @cheapwebmonkey
 Robert Kahne @rkahne  
 
 ### Core Members
-Chris Harrell @lazarusllc 
+Chris Harrell @lazarusllc  
 Pat Smith @cityresearch   
 Austyn Hill @thelilacllama    
 Becky Steele @ladyofsteele   
