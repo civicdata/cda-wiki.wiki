@@ -1,3 +1,5 @@
+## This is a living document and as such, it can and will be adjusted by Civic Data Alliance's CoC committee
+
 **Code for America's Code of Conduct**
 
 The Code for America community expects that Code for America network activities, events, and digital forums:
