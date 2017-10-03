@@ -74,7 +74,7 @@ Respect the agency of others, always, but especially if you disagree.
 6. NOT ALL OPINIONS ARE EQUAL
 We give no quarter to harmful opinions, and will not entertain anyone ‘debating’ their merits. This includes ‘reverse’ anything, whether it’s racism, sexism, or any other axis, as well as white supremacy, white feminism, exclusionary radical feminism of any kind, anti-semitism, any kind of apologism, and the use of ableist language.
 
-We are pro-choice. We support sex workers, and the decriminalisation of sex work. We celebrate the full spectrum of gender expression, sexual orientation, and attraction.
+We respect a woman’s right to make her own choices about her own body. We celebrate the full spectrum of gender expression, sexual orientation, and attraction.
 
 7. ANGER IS VALID, AGGRESSION IS NOT
 The expression of justified anger will not to be policed within this space. Tone policing and the expectation of politeness have long been used as tools for oppression, as reasons for dismissal of valid arguments, and we will not be complicit in propagating that behaviour.
