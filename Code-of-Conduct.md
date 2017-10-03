@@ -94,7 +94,7 @@ If you consider a particular intervention to be in violation of these rules, see
 We do not condone threats, violence, hate speech, harrassment, or any other actions that are deemed by moderators to have caused significant harm or distress to members of this group. Such actions are ground for immediate removal.
 
 11. REPORTING VIOLATIONS
-If someone violates these rules, report them as soon as possible to one of the responsible moderators. For the Facebook group, this is best done by reporting the post via its ‘report to admin’ feature. If you are attending an event, contact one of the organisers.
+If someone violates these rules, report them as soon as possible to one of the responsible moderators. For the Facebook group, this is best done by reporting the post via its ‘report to admin’ feature. It you are on Twitter, this is best accomplished by sending a DM to CDA's Twitter account. If you are attending an event, contact one of the organisers.
 
 12. HANDLING ADMIN AND MODERATOR MISCONDUCT
 CDA is run by volunteers, people who make mistakes just like anyone else, and none of us are above reproach. Please report any violations of these rules by admins or moderator to a different admin or moderator.
