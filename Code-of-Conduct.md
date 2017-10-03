@@ -97,4 +97,4 @@ We do not condone threats, violence, hate speech, harrassment, or any other acti
 If someone violates these rules, report them as soon as possible to one of the responsible moderators. For the Facebook group, this is best done by reporting the post via its ‘report to admin’ feature. If you are attending an event, contact one of the organisers.
 
 12. HANDLING ADMIN AND MODERATOR MISCONDUCT
-The Feminist Club Amsterdam is run by volunteers, people who make mistakes just like anyone else, and none of us are above reproach. Please report any violations of these rules by admins or moderator to a different admin or moderator.
+CDA is run by volunteers, people who make mistakes just like anyone else, and none of us are above reproach. Please report any violations of these rules by admins or moderator to a different admin or moderator.
