@@ -22,7 +22,7 @@ Code for America's Anti-Harassment Policy
 
 This anti-harassment policy is based on the example policy from the Geek Feminism wiki, created by the Ada Initiative and other volunteers.
 
-This policy is based on several other policies, including the Ohio LinuxFest anti-harassment policy, written by Esther Filderman and Beth Lynn Eicher, and the Con Anti-Harassment Project. Mary Gardiner, Valerie Aurora, Sarah Smith, and Donna Benjamin generalized the policies and added supporting material. Many members of LinuxChix, Geek Feminism and other groups contributed to this work.
+This policy is based on several other policies, including the Feminist Group of Amsterdam, Ohio LinuxFest anti-harassment policy, written by Esther Filderman and Beth Lynn Eicher, and the Con Anti-Harassment Project. Mary Gardiner, Valerie Aurora, Sarah Smith, and Donna Benjamin generalized the policies and added supporting material. Many members of LinuxChix, Geek Feminism and other groups contributed to this work.
 
 All Code for America network activities, events, and digital forums and their staff, presenters, and participants are held to an anti-harassment policy, included below.
 
@@ -34,7 +34,7 @@ Harassment includes but is not limited to: offensive verbal or written comments 
 
 If a participant engages in harassing behavior, the organizers may take any action they deem appropriate, including warning the offender or expulsion from Code for America network activities, events, and digital forums.
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of the event staff or forum administrator immediately. You can contact them at [EVENT ORGANIZER/FORUM ADMINISTRATOR EMAIL AND PHONE NUMBER]. Event staff or forum administrators will be happy to help participants contact hotel/venue security or local law enforcement, provide escorts, or otherwise assist those experiencing harassment to feel safe for the duration of the event.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a member of the event staff or forum administrator immediately. You can [__contact them here__] (margeaux@civicdataalliance.org). Event staff or forum administrators will be happy to help participants contact hotel/venue security or local law enforcement, provide escorts, or otherwise assist those experiencing harassment to feel safe for the duration of the event.
 
 If you cannot reach an event organizer or forum administrator and/or it is an emergency, please call 911 and/or remove yourself from the situation.
 
@@ -44,9 +44,9 @@ We value your attendance and hope that by communicating these expectations widel
 
 Email Template for Anti-Harassment Reporting
 
-SUBJECT: Safe Space alert at [EVENT NAME]
+SUBJECT: Safe Space alert at Civic Data Alliance
 
-I am writing because of harassment at a Code for America Communities event, (NAME, PLACE, DATE OF EVENT).
+I am writing because of harassment at a CDA/Code for America Communities event, (NAME, PLACE, DATE OF EVENT or Slack).
 
 You can reach me at (CONTACT INFO). Thank you.
 
@@ -54,12 +54,12 @@ You can reach me at (CONTACT INFO). Thank you.
 We recognise that everyone makes mistakes. We are forgiving, but not lenient. Repeated violations of these rules will results in any actions deemed appropriate by moderators, including warning the offender and removal from the community.
 
 1. WE ARE INCLUSIVE
-Do not engage in racist, homophobic, transphobic, ableist, sexist, ageist, or otherwise exclusionary behaviour, including, but not limited to, any and all forms of shaming, erasure, and victim blaming. Do not make exclusionary jokes, not even ironically.
+Do not engage in racist, homophobic, transphobic, ableist, sexist, ageist, or otherwise exclusionary behavior, including, but not limited to, any and all forms of shaming, erasure, and victim blaming. Do not make exclusionary jokes, not even ironically.
 2. WE ARE INTERSECTIONAL
 We expect you to be willing to examine your privilege, language and other habits while you are here, and work on a growing understanding of intersectional feminism. We aim to be a place of learning, but we also expect you to do a lot of the grunt work of understanding basic concepts yourself; use the resources made available to you, search the group for any previous discussions, and search the Internet.
 
 3. THIS IS A SAFE SPACE
-We aim to be a safe space for all our members. We consider impact before intent, and prioritise the safety of marginalised people over the comfort of the privileged. This means that, especially as a white person, you might be called out on problematic behaviour. Do not confuse the discomfort this brings with being ‘unsafe’.
+We aim to be a safe space for all our members. We consider impact before intent, and prioritize the safety of marginalised people over the comfort of the privileged. This means that, especially as a white person, you might be called out on problematic behavior. Do not confuse the discomfort this brings with being ‘unsafe’.
 
 We expect you to get explicit, enthusiastic consent for any manner of physical contact, including sexual attention, and simulated physical contact in online conversations. Respect boundaries, including, but not limited to, the withdrawal of consent at any time.
 
@@ -77,7 +77,7 @@ We give no quarter to harmful opinions, and will not entertain anyone ‘debatin
 We respect a woman’s right to make her own choices about her own body. We celebrate the full spectrum of gender expression, sexual orientation, and attraction.
 
 7. ANGER IS VALID, AGGRESSION IS NOT
-The expression of justified anger will not to be policed within this space. Tone policing and the expectation of politeness have long been used as tools for oppression, as reasons for dismissal of valid arguments, and we will not be complicit in propagating that behaviour.
+The expression of justified anger will not to be policed within this space. Tone policing and the expectation of politeness have long been used as tools for oppression, as reasons for dismissal of valid arguments, and we will not be complicit in propagating that behavior.
 There is no room for aggression, however; do not let your anger tempt you into violating the rules of this space.
 
 8. BE EMPATHETIC
